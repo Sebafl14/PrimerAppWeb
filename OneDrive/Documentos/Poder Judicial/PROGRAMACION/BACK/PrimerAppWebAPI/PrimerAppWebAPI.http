@@ -1,0 +1,6 @@
+@PrimerAppWebAPI_HostAddress = http://localhost:5174
+
+GET {{PrimerAppWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
